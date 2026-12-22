@@ -2,6 +2,7 @@
 import { useState } from 'react'
 import './App.css'
 import BusinessInput from './BusinessInput'
+import CompetitorAnalysis from './CompetitorAnalysis'
 
 function App() {
   const [activePage, setActivePage] = useState('Dashboard')
@@ -66,41 +67,25 @@ function App() {
 
             <section className="cards">
 
-              <div
-                className="card"
-                onClick={() => showPage('Business Input')}
-                style={{ cursor: 'pointer' }}
-              >
+              <div className="card" onClick={() => showPage('Business Input')}>
                 <h3>Business Opportunities</h3>
                 <h2>Explore</h2>
                 <p>Discover potential business ideas</p>
               </div>
 
-              <div
-                className="card"
-                onClick={() => showPage('Competitor Analysis')}
-                style={{ cursor: 'pointer' }}
-              >
+              <div className="card" onClick={() => showPage('Competitor Analysis')}>
                 <h3>Competitor Analysis</h3>
                 <h2>Analyze</h2>
                 <p>Understand your local competition</p>
               </div>
 
-              <div
-                className="card"
-                onClick={() => showPage('Financial Feasibility')}
-                style={{ cursor: 'pointer' }}
-              >
+              <div className="card" onClick={() => showPage('Financial Feasibility')}>
                 <h3>Financial Feasibility</h3>
                 <h2>Evaluate</h2>
                 <p>Estimate costs and profitability</p>
               </div>
 
-              <div
-                className="card"
-                onClick={() => showPage('Business Risk Assessment')}
-                style={{ cursor: 'pointer' }}
-              >
+              <div className="card" onClick={() => showPage('Business Risk Assessment')}>
                 <h3>Business Risk</h3>
                 <h2>Assess</h2>
                 <p>Identify possible business risks</p>
@@ -122,8 +107,11 @@ function App() {
 
         {activePage === 'Business Input' && <BusinessInput />}
 
+        {activePage === 'Competitor Analysis' && <CompetitorAnalysis />}
+
         {activePage !== 'Dashboard' &&
-          activePage !== 'Business Input' && (
+          activePage !== 'Business Input' &&
+          activePage !== 'Competitor Analysis' && (
             <section className="info-section">
               <h1>{activePage}</h1>
               <p>
