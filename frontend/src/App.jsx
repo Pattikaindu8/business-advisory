@@ -3,6 +3,7 @@ import { useState } from 'react'
 import './App.css'
 import BusinessInput from './BusinessInput'
 import CompetitorAnalysis from './CompetitorAnalysis'
+import CustomerReviewAnalysis from './CustomerReviewAnalysis'
 
 function App() {
   const [activePage, setActivePage] = useState('Dashboard')
@@ -109,9 +110,12 @@ function App() {
 
         {activePage === 'Competitor Analysis' && <CompetitorAnalysis />}
 
+        {activePage === 'Customer Review Analysis' && <CustomerReviewAnalysis />}
+        
         {activePage !== 'Dashboard' &&
           activePage !== 'Business Input' &&
-          activePage !== 'Competitor Analysis' && (
+          activePage !== 'Competitor Analysis' && 
+          activePage !== 'Customer Review Analysis' &&(
             <section className="info-section">
               <h1>{activePage}</h1>
               <p>
