@@ -1,94 +1,122 @@
 
-import { useState } from 'react'
-import './CompetitorAnalysis.css'
+import React, { useState } from "react";
+import "./CompetitorAnalysis.css";
 
 function CompetitorAnalysis() {
-  const [category, setCategory] = useState('')
-  const [location, setLocation] = useState('')
-  const [competitors, setCompetitors] = useState([])
-  const [searched, setSearched] = useState(false)
+  const [businessType, setBusinessType] = useState("");
+  const [location, setLocation] = useState("");
+  const [analyzed, setAnalyzed] = useState(false);
 
-  function handleSearch(event) {
-    event.preventDefault()
+  const competitors = [
+    {
+      name: "ABC Business",
+      rating: "4.2/5",
+      price: "₹200 - ₹500",
+      strength: "Good customer service"
+    },
+    {
+      name: "XYZ Business",
+      rating: "3.8/5",
+      price: "₹150 - ₹400",
+      strength: "Affordable pricing"
+    },
+    {
+      name: "City Business",
+      rating: "4.5/5",
+      price: "₹250 - ₹600",
+      strength: "High customer satisfaction"
+    }
+  ];
 
-    setCompetitors([
-      {
-        name: 'ABC Business',
-        rating: '4.2 / 5',
-        price: '₹200 - ₹500',
-        service: 'Quality products and customer service'
-      },
-      {
-        name: 'XYZ Business',
-        rating: '4.0 / 5',
-        price: '₹300 - ₹600',
-        service: 'Affordable products and fast service'
-      },
-      {
-        name: 'City Business',
-        rating: '3.8 / 5',
-        price: '₹150 - ₹400',
-        service: 'Budget-friendly products'
-      }
-    ])
-
-    setSearched(true)
-  }
+  const handleAnalyze = (e) => {
+    e.preventDefault();
+    setAnalyzed(true);
+  };
 
   return (
     <div className="competitor-page">
-      <h1>Competitor Analysis</h1>
-      <p>Analyze competing businesses in your preferred location.</p>
 
-      <form className="competitor-form" onSubmit={handleSearch}>
-        <label>Business Category</label>
-        <select
-          value={category}
-          onChange={(e) => setCategory(e.target.value)}
+      <h1>Competitor Analysis</h1>
+
+      <p>
+        Analyze nearby competitors and understand their strengths,
+        pricing and customer ratings.
+      </p>
+
+      <form className="competitor-form" onSubmit={handleAnalyze}>
+
+        <label>Business Type</label>
+        <input
+          type="text"
+          placeholder="Example: Restaurant"
+          value={businessType}
+          onChange={(e) => {
+            setBusinessType(e.target.value);
+            setAnalyzed(false);
+          }}
           required
-        >
-          <option value="">Select category</option>
-          <option>Restaurant</option>
-          <option>Retail Shop</option>
-          <option>Educational Institute</option>
-          <option>Healthcare</option>
-          <option>Technology</option>
-          <option>Other</option>
-        </select>
+        />
 
         <label>Preferred Location</label>
         <input
           type="text"
-          placeholder="Enter city or area"
+          placeholder="Example: Nellore"
           value={location}
-          onChange={(e) => setLocation(e.target.value)}
+          onChange={(e) => {
+            setLocation(e.target.value);
+            setAnalyzed(false);
+          }}
           required
         />
 
-        <button type="submit">Analyze Competitors</button>
+        <button type="submit">
+          Analyze Competitors
+        </button>
+
       </form>
 
-      {searched && (
+      {analyzed && (
         <div className="competitor-results">
+
           <h2>Competitor Results</h2>
+
           <p>
-            Category: {category} | Location: {location}
+            Sample competitors for {businessType} in {location}
           </p>
 
           <div className="competitor-cards">
+
             {competitors.map((item, index) => (
               <div className="competitor-card" key={index}>
+
                 <h3>{item.name}</h3>
-                <p><strong>Rating:</strong> {item.rating}</p>
-                <p><strong>Average Price:</strong> {item.price}</p>
-                <p><strong>Services:</strong> {item.service}</p>
+
+                <p>
+                  <strong>Rating:</strong> {item.rating}
+                </p>
+
+                <p>
+                  <strong>Price:</strong> {item.price}
+                </p>
+
+                <p>
+                  <strong>Strength:</strong> {item.strength}
+                </p>
+
               </div>
             ))}
+
           </div>
+
+          <p>
+            Note: These are demonstration results, not live competitor data.
+          </p>
+
         </div>
       )}
+
     </div>
-  )
+  );
 }
 
-export default CompetitorAnalysis
+export default CompetitorAnalysis;
