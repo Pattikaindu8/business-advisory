@@ -1,0 +1,277 @@
+
+.market-gap-page {
+  padding: 15px;
+  color: #243B39;
+}
+
+/* Header */
+
+.market-gap-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.market-gap-header h1 {
+  color: #285D58;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.market-gap-header p {
+  color: #607572;
+  font-size: 15px;
+}
+
+.gap-header-tag {
+  background: #BCDDDC;
+  color: #285D58;
+  padding: 10px 16px;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Form */
+
+.gap-form {
+  background: #FFFFFF;
+  padding: 30px;
+  max-width: 850px;
+  border-radius: 12px;
+  border: 1px solid #A8CECA;
+  box-shadow: 0 4px 15px rgba(35, 82, 77, 0.09);
+}
+
+.gap-section-heading {
+  border-bottom: 2px solid #BCDDDC;
+  padding-bottom: 17px;
+  margin-bottom: 22px;
+}
+
+.gap-section-heading h2 {
+  font-size: 20px;
+  color: #285D58;
+  margin-bottom: 7px;
+}
+
+.gap-section-heading p {
+  color: #718481;
+  font-size: 13px;
+}
+
+/* Fields */
+
+.gap-field {
+  margin-bottom: 22px;
+}
+
+.gap-field label {
+  display: block;
+  margin-bottom: 9px;
+  color: #315F5B;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.gap-field label span {
+  color: #B34B4B;
+}
+
+.gap-field input,
+.gap-field textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #A9C9C5;
+  border-radius: 7px;
+  background: #FAFDFC;
+  color: #263F3D;
+  font-size: 14px;
+  font-family: inherit;
+  box-sizing: border-box;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.gap-field input:focus,
+.gap-field textarea:focus {
+  border-color: #478E87;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 3px rgba(72, 143, 135, 0.13);
+}
+
+.gap-field input::placeholder,
+.gap-field textarea::placeholder {
+  color: #91A5A2;
+}
+
+.gap-field textarea {
+  resize: vertical;
+}
+
+.gap-field small {
+  display: block;
+  color: #728580;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+/* Button */
+
+.discover-button {
+  background: #367F78;
+  color: #FFFFFF;
+  border: none;
+  padding: 13px 24px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.discover-button:hover {
+  background: #285F59;
+  box-shadow: 0 4px 10px rgba(40, 95, 89, 0.2);
+}
+
+/* Results */
+
+.gap-results {
+  margin-top: 32px;
+}
+
+.results-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.results-header h2 {
+  color: #285D58;
+  font-size: 22px;
+}
+
+.results-header span {
+  background: #D7EAE8;
+  color: #285D58;
+  padding: 8px 13px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Category */
+
+.gap-category {
+  background: #BCDDDC;
+  border-left: 5px solid #367F78;
+  padding: 19px 22px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+
+.gap-category span {
+  color: #426C67;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.gap-category h3 {
+  color: #244F4A;
+  font-size: 19px;
+  margin-top: 7px;
+}
+
+/* Result Cards */
+
+.gap-result-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.gap-card {
+  background: #FFFFFF;
+  padding: 22px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: 1px solid #BCDDDC;
+  box-shadow: 0 3px 12px rgba(35, 82, 77, 0.07);
+}
+
+.gap-card h3 {
+  color: #367F78;
+  font-size: 17px;
+  margin-bottom: 16px;
+}
+
+.gap-card ul {
+  padding-left: 20px;
+}
+
+.gap-card li {
+  color: #526966;
+  margin: 12px 0;
+  line-height: 1.6;
+}
+
+/* Opportunity */
+
+.gap-card.opportunity {
+  background: #F7FAF9;
+  border-left: 5px solid #367F78;
+}
+
+.opportunity li strong {
+  color: #285D58;
+}
+
+.opportunity li p {
+  margin-top: 5px;
+  color: #607572;
+}
+
+/* Note */
+
+.gap-note {
+  background: #DCECEA;
+  border: 1px solid #BCDDDC;
+  padding: 17px;
+  border-radius: 8px;
+  color: #315F5B;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+  .market-gap-page {
+    padding: 8px;
+  }
+
+  .market-gap-header h1 {
+    font-size: 23px;
+  }
+
+  .gap-form {
+    padding: 19px;
+  }
+
+  .gap-result-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .results-header {
+    align-items: flex-start;
+  }
+}

@@ -4,6 +4,7 @@ import './App.css'
 import BusinessInput from './BusinessInput'
 import CompetitorAnalysis from './CompetitorAnalysis'
 import CustomerReviewAnalysis from './CustomerReviewAnalysis'
+import MarketGapDiscovery from './MarketGapDiscovery'
 
 function App() {
   const [activePage, setActivePage] = useState('Dashboard')
@@ -111,11 +112,12 @@ function App() {
         {activePage === 'Competitor Analysis' && <CompetitorAnalysis />}
 
         {activePage === 'Customer Review Analysis' && <CustomerReviewAnalysis />}
-        
+        {activePage === 'Market Gap Discovery' && <MarketGapDiscovery />}
         {activePage !== 'Dashboard' &&
           activePage !== 'Business Input' &&
           activePage !== 'Competitor Analysis' && 
-          activePage !== 'Customer Review Analysis' &&(
+          activePage !== 'Customer Review Analysis' &&
+          activePage !== 'Market Gap Discovery' &&(
             <section className="info-section">
               <h1>{activePage}</h1>
               <p>
