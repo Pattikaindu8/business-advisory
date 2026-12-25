@@ -1,0 +1,270 @@
+
+.location-page {
+  padding: 20px;
+  color: #2B6777;
+  min-height: 100vh;
+  background: #FFFFFF;
+}
+
+/* Header */
+
+.location-header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.location-header h1 {
+  color: #2B6777;
+  font-size: 29px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.location-header p {
+  color: #2B6777;
+  font-size: 15px;
+}
+
+/* Form */
+
+.location-form {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 30px;
+  background: #FFFFFF;
+  border: 1px solid #C8D8E4;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(43, 103, 119, 0.10);
+}
+
+.location-section-heading {
+  border-bottom: 2px solid #C8D8E4;
+  padding-bottom: 16px;
+  margin-bottom: 22px;
+}
+
+.location-section-heading h2 {
+  color: #2B6777;
+  font-size: 20px;
+  margin-bottom: 7px;
+}
+
+.location-section-heading p {
+  color: #2B6777;
+  font-size: 13px;
+}
+
+.analysis-heading {
+  margin-top: 30px;
+}
+
+/* Input Grid */
+
+.location-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.location-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 8px;
+}
+
+.location-field label {
+  color: #2B6777;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.location-field label span {
+  color: #52AB98;
+}
+
+.location-field input,
+.location-field select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #C8D8E4;
+  border-radius: 7px;
+  background: #FFFFFF;
+  color: #2B6777;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  box-sizing: border-box;
+  transition: 0.2s ease;
+}
+
+.location-field input:focus,
+.location-field select:focus {
+  border: 2px solid #52AB98;
+  box-shadow: 0 0 0 3px rgba(82, 171, 152, 0.15);
+}
+
+.location-field input::placeholder {
+  color: #2B6777;
+  opacity: 0.55;
+}
+
+/* Analyze Button */
+
+.location-button {
+  margin-top: 25px;
+  padding: 14px 26px;
+  background: #2B6777;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.location-button:hover {
+  background: #52AB98;
+  color: #FFFFFF;
+  box-shadow: 0 4px 10px rgba(43, 103, 119, 0.2);
+}
+
+/* Results */
+
+.location-results {
+  max-width: 950px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #FFFFFF;
+  border: 1px solid #C8D8E4;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(43, 103, 119, 0.08);
+}
+
+.location-results > h2 {
+  color: #2B6777;
+  margin-bottom: 22px;
+  font-size: 22px;
+}
+
+/* Location Summary */
+
+.location-summary {
+  padding: 20px;
+  background: #2B6777;
+  color: #FFFFFF;
+  border-radius: 9px;
+  margin-bottom: 20px;
+}
+
+.location-summary span,
+.location-summary h3,
+.location-summary p {
+  color: #FFFFFF;
+}
+
+.location-summary span {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.location-summary h3 {
+  margin: 10px 0;
+  font-size: 19px;
+}
+
+/* Suitability Score */
+
+.location-score {
+  padding: 22px;
+  background: #C8D8E4;
+  border-left: 5px solid #52AB98;
+  border-radius: 9px;
+  margin-bottom: 20px;
+}
+
+.location-score span {
+  color: #2B6777;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.location-score h2 {
+  color: #2B6777;
+  font-size: 34px;
+  margin: 10px 0;
+}
+
+.location-score p {
+  color: #2B6777;
+  font-size: 14px;
+}
+
+/* Result Cards */
+
+.location-result-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.location-result-card {
+  padding: 20px;
+  background: #FFFFFF;
+  border: 1px solid #C8D8E4;
+  border-radius: 9px;
+}
+
+.location-result-card h3 {
+  color: #2B6777;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.location-result-card p {
+  color: #52AB98;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Note */
+
+.location-note {
+  margin-top: 20px;
+  padding: 16px;
+  background: #C8D8E4;
+  border-left: 4px solid #52AB98;
+  border-radius: 7px;
+  color: #2B6777;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+  .location-page {
+    padding: 10px;
+  }
+
+  .location-header h1 {
+    font-size: 24px;
+  }
+
+  .location-form,
+  .location-results {
+    padding: 18px;
+  }
+
+  .location-grid,
+  .location-result-grid {
+    grid-template-columns: 1fr;
+  }
+}
